@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purrfect Match - Adopt a Kitten</title>
+    <meta name="description" content="Find your new best friend. Adopt adorable kittens looking for a forever home.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="logo">Purrfect Match</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#kittens">Kittens</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn-primary">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="hero" id="home">
+            <div class="hero-content container">
+                <h1>Find Your <span class="highlight">Purrfect</span> Companion</h1>
+                <p>Give a loving home to a kitten in need. Browse our available kittens and start your adoption journey
+                    today.</p>
+                <a href="#kittens" class="btn-large">Adopt a Kitten</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="kittens" class="kittens-section container">
+            <div class="section-header">
+                <h2>Meet Our Kittens</h2>
+                <p>These adorable fluffballs are ready to meet you.</p>
+            </div>
+
+            <div class="kitten-grid">
+                <!-- Kitten 1 -->
+                <article class="kitten-card">
+                    <div class="card-image">
+                        <img src="images/white.png" alt="Snowball, a fluffy white kitten">
+                        <span class="status-badge available">Available</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Snowball</h3>
+                        <p class="breed">Persian Mix</p>
+                        <div class="details">
+                            <span><i class="icon">🎂</i> 3 Months</span>
+                            <span><i class="icon">♀</i> Female</span>
+                        </div>
+                        <button class="btn-outline view-profile" data-id="1">View Profile</button>
+                    </div>
+                </article>
+
+                <!-- Kitten 2 -->
+                <article class="kitten-card">
+                    <div class="card-image">
+                        <img src="images/tabby.png" alt="Tiger, a playful tabby kitten">
+                        <span class="status-badge available">Available</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tiger</h3>
+                        <p class="breed">Tabby Shorthair</p>
+                        <div class="details">
+                            <span><i class="icon">🎂</i> 4 Months</span>
+                            <span><i class="icon">♂</i> Male</span>
+                        </div>
+                        <button class="btn-outline view-profile" data-id="2">View Profile</button>
+                    </div>
+                </article>
+
+                <!-- Kitten 3 -->
+                <article class="kitten-card">
+                    <div class="card-image">
+                        <img src="images/calico.png" alt="Luna, a sleeping calico kitten">
+                        <span class="status-badge pending">Adoption Pending</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Luna</h3>
+                        <p class="breed">Calico</p>
+                        <div class="details">
+                            <span><i class="icon">🎂</i> 2 Months</span>
+                            <span><i class="icon">♀</i> Female</span>
+                        </div>
+                        <button class="btn-outline view-profile" data-id="3">View Profile</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <h2>Why Adopt?</h2>
+                    <p>Adopting a kitten saves a life and brings joy to your home. All our kittens are vaccinated,
+                        microchipped, and ready for love.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 Purrfect Match. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="profile-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
